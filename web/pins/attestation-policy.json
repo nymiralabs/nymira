@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "attestation_root_pk": "",
   "accepted_measurements": [],
   "deployments": [
@@ -57,7 +57,8 @@
     {
       "role": "gateway",
       "compose_hashes": [
-        "df993ef76aa11754b45b10daaba7129f086768b45a9607b59b953c43384bb92d"
+        "df993ef76aa11754b45b10daaba7129f086768b45a9607b59b953c43384bb92d",
+        "78550088315dbca12dcdf43d205b60ed74edadf548d58818680b5d463b05168e"
       ],
       "os_image_hash": "4597735f1a38ad8ec9f781356b88737fc052062deb7c9aaa4be89bf1b35643ca",
       "mr_td": "20038376b145055508e1a8538a864857e8180f989ea8aac4954d432c494872aa48e6946b381fe6bb28d8b9e703ed65d3",
@@ -81,5 +82,5 @@
       "official_source_verified": false
     }
   ],
-  "signature": "fa6192e8115a3c794d2c1720003c510bc63fc8f75680947c67f90f20a2ca9db5a9cd38ffb71b1193f29d76450469b711f60f0914fd42eedd6f256fca4bd07a0c"
+  "signature": "e845359c83e0451d757273af5055f3f815133a5e483336a4f2bd43ffc8011a7c0d04b9a889ede33038c466a9ab7fd564654b5c1a5bae6053b387c5ab1ea21207"
 }
