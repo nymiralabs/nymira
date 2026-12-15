@@ -93,3 +93,8 @@ When NEAR AI deploys a new image or compose file, the new values are not in the 
 
 - Lists the deployments seen in NEAR AI's live attestation on 13 December 2026 and not listed before: `78550088315d…` (gateway). Signed unattended from a fresh read in which every entry verified (Intel quote and an UpToDate TCB, nonce and signer binding, event log, compose file); NVIDIA's GPU verdict was not checked. No reference NEAR AI publishes for these values is known: they are accepted on the provider's word.
 - Everything else is as in version 15.
+
+## Version 17
+
+- Lists the deployments seen in NEAR AI's live attestation on 15 December 2026 and not listed before: `c3044094e323…` (gateway). Signed unattended from a fresh read in which every entry verified (Intel quote and an UpToDate TCB, nonce and signer binding, event log, compose file); NVIDIA's GPU verdict was not checked. No reference NEAR AI publishes for these values is known: they are accepted on the provider's word.
+- Everything else is as in version 16.
