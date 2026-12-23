@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "attestation_root_pk": "",
   "accepted_measurements": [],
   "deployments": [
@@ -35,7 +35,8 @@
         "fb81c6f2c1eae762ece8912e1f50e80697964cc93a112da03834369fa1ab5b0b",
         "e3902667a26282dd8b4015a901848c521b20243a155a457148f88acf48a45959",
         "e4b83d924284eece9b972d8e18bd88dac4dd529031b00311ef5044eaa60ba8d9",
-        "d7871cce53c04f1ceae14ec277e2c33b83d275ce0ee8158bac3362113d67f19b"
+        "d7871cce53c04f1ceae14ec277e2c33b83d275ce0ee8158bac3362113d67f19b",
+        "13c4fa81a54fa5744f004aa82ee8ce299deb45f0fdc25dac138db2f741930905"
       ],
       "os_image_hash": "3bb7d262416f47db06855d7b7cf7d380538747206014b3c0adcddfef9b7c4ef2",
       "mr_td": "e107136c99ae1745ab299e9462927890b7b1c984d5ef53fa5830584ad4246db663fdf96563b913e9e2471906b26f7aae",
@@ -85,5 +86,5 @@
       "official_source_verified": false
     }
   ],
-  "signature": "556ed943f6beb8e350e28c0de67276ac3749a23d28572d221e4253011f10d5298a302da1824c7bb50346737e7448188a05e74ffe3160417f26aff8ca92b20f0d"
+  "signature": "8ec6c1e0b4671ccc9e928da224ddb157834ae5918b38e581d9a0b82c41df89661ce3703b0f7667fdba66ade668816a697f0a83842c086edc4338653d68469c04"
 }
