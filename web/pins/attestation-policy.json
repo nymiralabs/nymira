@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "attestation_root_pk": "",
   "accepted_measurements": [],
   "deployments": [
@@ -69,6 +69,17 @@
       "rtmr0": "d090162bff4b1d1dc74dc59dc548838efc4b811b173da8536efa8e2a9c045da70ee092301293ad90afebee448bcd0211",
       "rtmr1": "786417fa26b5d90d1289025506055e511ff09fd608f4727bb3cf159279a52af23117b6248024d0b186aceabebf6f86ec",
       "rtmr2": "255b32bf5ea23ac7f1d2b94926a500abb532d6f640d26dd5c07eff7011bac2f271420a433a4c0041cad889009296ffae"
+    },
+    {
+      "role": "model",
+      "compose_hashes": [
+        "696db829bee32cb4d8af4625edfefe2c37a880932a848849888997eb12a5f994"
+      ],
+      "os_image_hash": "3bb7d262416f47db06855d7b7cf7d380538747206014b3c0adcddfef9b7c4ef2",
+      "mr_td": "e107136c99ae1745ab299e9462927890b7b1c984d5ef53fa5830584ad4246db663fdf96563b913e9e2471906b26f7aae",
+      "rtmr0": "aebc82ac0a49277109180dd52284e8f9a7a40f17ba6839cea63562bf00ede039995feeda52211ea6ad93a4239e6235f2",
+      "rtmr1": "786417fa26b5d90d1289025506055e511ff09fd608f4727bb3cf159279a52af23117b6248024d0b186aceabebf6f86ec",
+      "rtmr2": "41800152afda682372d33b484e357002e2b179f64b7882e0f0529ad2373ad93898a3b4d3ffb9a433f406b986d4f4f291"
     }
   ],
   "accepted_tcb_statuses": [
@@ -86,5 +97,5 @@
       "official_source_verified": false
     }
   ],
-  "signature": "8ec6c1e0b4671ccc9e928da224ddb157834ae5918b38e581d9a0b82c41df89661ce3703b0f7667fdba66ade668816a697f0a83842c086edc4338653d68469c04"
+  "signature": "fdfffd9ee821250abb6de1f4ff309c3546a2087387791e453d34145b1c0dff78201c1f2646731103b20929f87f6c23cfd8c0732af168d5cf5548c25507313d09"
 }
